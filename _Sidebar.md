@@ -1,7 +1,8 @@
-### 
+###
 
 ### Exclusive design principles
-- [Study situation](<./Study situation.md>)
-- [Ignore conventions](<./Ignore conventions.md>)
-- [Prioritise identity](<./Prioritise identity.md>)
-- [Add nonsense](<./Add nonsense.md>)
+
+- [Study situation](./design-principles/Study-situation.md)
+- [Ignore conventions](./design-principles/Ignore-conventions.md)
+- [Prioritise identity](./design-principles/Prioritise-identity.md)
+- [Add nonsense](./design-principles/Add-nonsense.md)
