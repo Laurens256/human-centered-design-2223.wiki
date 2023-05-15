@@ -1,6 +1,6 @@
 Prioritise identity gaat om het belang van één specifieke gebruiker en hoe je je product rondom deze gebruiker ontwikkeld. Hoe gaat jouw gebruiker om met zijn/haar beperkingen en hoe kan jij hierop inspelen? Door dit principe goed toe te passen, ontwikkel je een product dat aansluit op de behoeften van jouw gebruiker in plaats van een gemiddelde gebruiker.
 
-## Observaties
+## Bevindingen
 
 Door het testen en interviewen met Petra ben ik veel over haar persoonlijkheid te weten gekomen. De observatie die met vlag en wimpel boven alle anderen uitsteekt is hoe belangrijk ze snelheid vindt. De screenreader die ze gebruikt leest teksten zo snel voor dat ik het soms niet eens kan volgen. Het liefst wil Petra dus alle nodige informatie horen zonder eerst door meerdere menu's te hoeven navigeren.
 

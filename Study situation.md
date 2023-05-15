@@ -1,6 +1,6 @@
 Study situation is het principe van het begrijpen van de context, behoeften en limitaties van de gebruiker. In plaats van te ontwerpen voor een gemiddelde gebruiker, ontwerp je specifiek voor de doeleinden van één gebruiker. Dit doe je door de gebruiker nauwkeurig te observeren tijdens het testen / interviewen.
 
-## Observaties
+## Bevindingen
 
 Omdat Petra blind geboren is, dacht ik in eerste instantie dat ze geen / weinig waarde zou hechten aan de kleur van haar kleding. Uit meerdere interviews en tests, is echter gebleken dat dit een van de belangrijkste dingen is om te weten voor haar digitale kledingkast. Ondanks dat Petra nooit gezien heeft, heeft ze wel een gevoel voor welke kleuren en tinten wel of niet bij elkaar staan. Dit is iets wat ze graag terug zou willen zien in de digitale kledingkast.
 
