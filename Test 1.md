@@ -2,9 +2,18 @@
 
 Deze eerste test is al best snel nadat we de opdracht hebben gekregen. Omdat het me toch handig leek om ten minste iets met Petra te testen, heb ik een kleine test gemaakt voor het navigeren van een aantal HTML input elementen. Deze test is niet heel uitgebreid maar geeft me hopelijk wel een beter beeld van hoe Petra met een computer omgaat.
 
-Tijdens het testen ga ik goed letten op mogelijke frustraties of juist pluspunten die Petra ervaart tijdens het gebruiken van de site. Deze punten kan ik dan weer meenemen in de volgende iteratie van mijn project.
+## Testplan
 
-<!-- todo: plaatje -->
+Hieronder volgen een aantal punten waar ik op ga letten tijdens het testen. Omdat ik nog niet helemaal weet hoe Petra met haar computer omgaat, is het extra belangrijk om hier goed op te letten.
+
+- Lukt het Petra de laptop te navigeren met het toetsenbord?
+- Weet Petra wanneer ze een kledingstuk heeft geselecteerd?
+- Lukt het Petra om de kledingstukken dmv het `<select>` element te selecteren?
+- Lukt het Petra om de kledingstukken dmv het `<input type="radio">` element te selecteren?
+
+<p align="center">
+	<img src="./img/test1.png" alt="Eerste test">
+</p>
 
 ## Bevindingen
 

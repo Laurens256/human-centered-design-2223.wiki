@@ -1,1 +1,1 @@
-Welcome to the human-centered-design-2223 wiki!
+Welkom bij de Human Centered Design Wiki. Voor dit project heb ik voor Petra, die blind is, een virtuele kledingkast ontworpen. De korte keynotes over dit project zijn te lezen in de [README](https://github.com/Laurens256/human-centered-design-2223/blob/main/README.md). Om meer te lezen over het proces van dit project, zit je hier goed.
