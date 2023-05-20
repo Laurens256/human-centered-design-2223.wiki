@@ -1,6 +1,6 @@
 ## Who?
 
-Petra is sinds haar geboorte blind. Toch leeft ze een "gewoon" leven. Ze werkt bij [Cliëntenbelang Amsterdam](https://www.clientenbelangamsterdam.nl/). Daarnaast heeft ze een eigen vertaalbureau en is ze vrijwilliger bij de [Luisterlijn](https://www.deluisterlijn.nl/). Haar hobby's zijn sporten en audiobooks luisteren. Shoppen vindt Petra ook leuk, dit doet ze meestal met vrienden / familie die haar helpen met passende kleding uitzoeken.
+Petra is sinds haar geboorte blind. Ze woont in Amsterdam en werkt daar bij bij [Cliëntenbelang Amsterdam](https://www.clientenbelangamsterdam.nl/). Daarnaast heeft ze een eigen vertaalbureau en is ze vrijwilliger bij de [Luisterlijn](https://www.deluisterlijn.nl/). Haar hobby's zijn sporten en audiobooks luisteren. Shoppen vindt Petra ook leuk, dit doet ze meestal met vrienden / familie die haar helpen met passende kleding uitzoeken.
 
 ## What?
 
