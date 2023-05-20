@@ -3,7 +3,9 @@
 
 Voor de tweede, grotere test, heb ik het filteren en selecteren van kledingstukken uitgewerkt. Kledingstukken kunnen gefilterd worden op stijl maar voor een verdere uitwerking zou dit ook op kleur en andere attributen kunnen. Het doel van deze test is om problemen te identificeren bij het kiezen en samenstellen van outfits.
 
-<!-- todo: plaatje -->
+<p align="center">
+	<img src="./img/test2.png" alt="website tijdens tweede test">
+</p>
 
 ## Testplan
 
