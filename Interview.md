@@ -1,8 +1,11 @@
+Om informatie op te doen over de situatie van Petra, hebben we in groepsverband een interview afgenomen. In dit interview hebben we onder andere inzicht gekregen over de manier hoe zij omgaat met het gebruiken van haar telefoon, laptop en smartwatch. Tijdens het voorbereiden van de interviewvragen, merkte ik dat ik al veel assumpties had over Petra en hoe zij omgaat met haar beperking. Tijdens het interview kwam ik erachter dat veel van deze assumpties niet klopten.
+
+## Assumpties die ik had
+- Petra gebruikt uitsluitend een braille toetsenbord
+
+
 ## Interview
-
-Om informatie op te doen over de situatie van Petra, hebben we in groepsverband een interview afgenomen. In dit interview hebben we onder andere inzicht gekregen over de manier hoe zij omgaat met het gebruiken van haar telefoon, laptop en smartwatch. Hieronder is het interview met samengevatte antwoorden te vinden.
-
-|   |   |
+| Vragen | Antwoorden |
 |---|---|
 | Bent u blind geboren of blind geworden? | Geboren |
 | Hoe ziet uw dagelijks leven eruit? | Ik ga gewoon naar het werk, soms werk ik thuis, soms op kantoor. Als ik op kantoor werk ga ik met het ov. Werken doe ik bij cliëntenbelang Amsterdam. |
