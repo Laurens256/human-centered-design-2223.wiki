@@ -2,6 +2,8 @@ Om informatie op te doen over de situatie van Petra, hebben we in groepsverband 
 
 ## Assumpties die ik had
 - Petra gebruikt uitsluitend een braille toetsenbord
+- Petra gebruikt alleen een laptop en geen telefoon
+- Niet zo snel in het gebruik van haar devices
 
 
 ## Interview
