@@ -15,6 +15,6 @@ Om informatie op te doen over de situatie van Petra, hebben we in groepsverband 
 | Waaraan identificeert u uw kledingstukken? | De stof en de vorm. |
 | Krijgt u veel hulp thuis? | Nee, is meestal niet nodig, behalve bij twijfel. |
 | Wat zijn uw irritaties aan applicaties/website met uw screen reader? | Hangt heel erg van de site af, soms is het helemaal niet toegankelijk. Soms komen er popups in de weg of knoppen hebben geen tekst / label. |
-| Vindt u het gebruik van een mobiel fijn?(En welke telefoon heeft u?) Zo nee wat gebruikt u dan als alternatief? | Ja, ik gebruik gewoon een telefoontje; een Iphone. Daarnaast gebruik ik ook een Apple smartwatch. |
+| Vindt u het gebruik van een mobiel fijn? (En welke telefoon heeft u?) Zo nee wat gebruikt u dan als alternatief? | Ja, ik gebruik gewoon een telefoontje; een Iphone. Daarnaast gebruik ik ook een Apple smartwatch. |
 | Heeft u op het web een ervaring gehad wat u echt fijn vond en uw beperking helemaal ondersteunde? | Zoeken in google werkt fijn. Meestal gebruik ik vaker / liever apps dan websites. Websites doen vaak veel verschillende dingen dus minder overzicht, apps doen meestal 1 ding goed. Een voorbeeld van een goede website is lovely.com |
 | Maakt u gebruik van siri en wat vind u ervan | Niet zo vaak. Siri is vaak heel traag of suf. Thuis heb ik wel een google nest. Die gebruik ik om de thermostaat te bedienen omdat die voorheen alleen digitaal bestuur kon worden. |
